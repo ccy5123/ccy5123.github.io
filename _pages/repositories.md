@@ -7,6 +7,13 @@ nav: true
 nav_order: 2
 ---
 
+## Live sites
+
+- [Physical Chemistry (LibreTexts), interactive edition](https://ccy5123.github.io/pchem-sim/): the textbook's pages beside 394 interactive demos that follow the reader through chapters 1–32. Made with [book2sim](https://github.com/ccy5123/book2sim).
+- [SDL Workflows Explorer](https://ccy5123.github.io/sdl-workflows-explorer/): browse the hardware workflows of closed-loop self-driving laboratories described in 237 published papers (the [sdl-workflows](https://doi.org/10.5281/zenodo.23857125) dataset), and lay out a workflow to compare with the recorded platforms.
+
+---
+
 {% if site.data.repositories.github_users %}
 
 ## GitHub users
