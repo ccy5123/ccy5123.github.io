@@ -11,6 +11,7 @@ nav_order: 2
 
 - [Physical Chemistry (LibreTexts), interactive edition](https://ccy5123.github.io/pchem-sim/): the textbook's pages beside 394 interactive demos that follow the reader through chapters 1–32. Made with [book2sim](https://github.com/ccy5123/book2sim).
 - [SDL Workflows Explorer](https://ccy5123.github.io/sdl-workflows-explorer/): browse the hardware workflows of closed-loop self-driving laboratories described in 237 published papers (the [sdl-workflows](https://doi.org/10.5281/zenodo.23857125) dataset), and lay out a workflow to compare with the recorded platforms.
+- [History of Mathematics: Primary Sources in Korean (preview)](https://ccy5123.github.io/math-history-sources-preview/): Korean translations of primary sources in the history of mathematics, each paragraph beside the original scan and a transcription, with notes in modern notation and a timeline of how ideas passed between works. In progress: Cardano's _Ars Magna_ (1545), chapters XI–XII.
 
 ---
 
